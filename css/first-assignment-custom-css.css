@@ -1,0 +1,41 @@
+*{padding: 0px; margin: 0px; font-family: "Rubin",verdana, serif, sans-serif; box-sizing: border-box;}
+header{border: 0px solid gray; margin: 0px; position: sticky; top: 0px; z-index: 1000;}
+.logo{width: 100px; height: 40px;}
+.font-weight{font-weight: bold; font-size: 38px;}
+.btn-bg{background-color: rgb(16, 16, 62); color: rgb(241, 207, 14);}
+.btn-bg:hover{background-color: rgb(43, 43, 93); color: rgb(241, 207, 14);}
+.btn-bg:active{background-color: rgb(43, 43, 93); color: rgb(241, 207, 14);}
+.indicators{width:18px !important; height:10px !important; border-radius: 50% !important; background: #f0f0f0 !important; margin: 5px !important; padding: 0px !important; box-sizing: border-box !important;}
+.icon{font-size: 100px; text-align: left;}
+h4{font-size: 20px; font-weight: bold;}
+.card-box{border: 0px solid gray; border-radius: 0px; background-color: whitesmoke; }
+.card-box:hover{transition-timing-function: ease-in-out; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);}
+.btn-card{background-color: rgb(16, 16, 62);}
+.stiker-box{border: 1px solid gray; width: 70px; height: 70px; position: absolute; right: 10%; top: -15%; border-radius: 50%; background-color: rgb(241, 207, 14);}
+.stiker-box:hover{background-color: rgb(43, 43, 93); color: rgb(241, 207, 14); transition-timing-function: ease-in-out; cursor: pointer;}
+.stiker-text{font-size: 20px; font-weight: bold;  position: absolute; top: 35%; left: 20%;}
+.small-box:hover{cursor: pointer;}
+.img-radius{border: 0px solid gray; width: 100px; height: 100px; border-radius: 50%;}
+.card-body-position{position: relative;}
+.img-scale:hover{transform: scale(1.01,1.01); transition-duration: 1s; transition-timing-function: ease-in-out; background-color: whitesmoke; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);}
+.time-box{border: 1px solid gray; float: left; width: 150px; height: 100px; display: flex; justify-content: center;}
+.time-box p{align-items: center;}
+.frm-container{background-color: rgba(16, 16, 62); color: white; border: 1px solid gray;}
+.sub-box{border: 1px solid white; width: 150px; height: 110px; text-align: center; margin: 20px; padding-top: 40px; border-radius: 10px; background-color: rgb(39, 39, 109);}
+.sub-box:hover{background-color: goldenrod;}
+.card-radius{border-radius: 0px 0px 5px 5px;}
+.teacher-img{border-radius: 0px 0px 0px 0px;}
+.expert{background-color: rgba(16, 16, 62); color: white; padding-bottom: 70px;}
+.expert-trainers img{border-radius: 5px;}
+.detail-box{position: absolute; top: 0px; right:0px; width: 100px; height: 100px; border: 1px solid gray; border-radius:5px; background-color: rgba(0, 0, 0, 0.25);}
+.h3{font-weight: bold; font-size: 25px; color: rgba(16, 16, 62);}
+.ftr-text h1{font-size: 25px; font-weight: bold; text-align: center; margin-top: 100px;}
+.ftr-end{margin-top: 100px;}
+.ftr-login{margin-top: 50px;}
+.frm-page{font-size: 12px; border-radius: 0px; margin-top: 10px; margin-bottom: 10px; border-top: 0px ;}
+.regform{border: 0px solid red; background-color: white; color: black; margin-top: 20px; padding: 30px;}
+.regform h2{font-size: 30px; font-weight: bold;}
+.sign-ftr{border-radius: 0px;}
+.teacher-name{font-size: 25px; font-weight: bold;}
+.expert-end{background-color: rgb(2, 2, 42); color: white; padding-bottom: 0px;}
+.expert-trainers img{border-radius: 5px;  display: flex; flex-direction: row;}
